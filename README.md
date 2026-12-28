@@ -1,8 +1,10 @@
-# OpenClash Guide — Clash Proxy Management for OpenWrt Routers
+<a href="https://openclash.app"><img src="https://openclash.app/favicon.ico" width="96" alt="OpenClash"></a>
 
-> Independent OpenClash guide: install the LuCI plugin on OpenWrt/iStoreOS, add a Clash YAML config, and route your whole network.
+# OpenClash — Clash Proxy Management for OpenWrt Routers
 
-**Full guide:** [openclash.app](https://openclash.app)
+>   OpenClash  : install the LuCI plugin on OpenWrt/iStoreOS, add a Clash YAML config, and route your whole network.
+
+**Website:** [openclash.app](https://openclash.app)
 
 ## What is OpenClash?
 
@@ -44,10 +46,10 @@ Shadowsocks, ShadowsocksR, VMess, VLESS, Trojan, Snell, TUIC and Hysteria, via t
 
 Usually the core build does not match your CPU, or ruby/ruby-yaml is missing. Check the log, back up your config before changes, and set a dashboard secret (it is empty by default).
 
-## Full guide and updates
+## Website and updates
 
-Step-by-step articles, comparisons and troubleshooting live on the guide site: **[https://openclash.app](https://openclash.app)**
+Step-by-step articles, comparisons and troubleshooting live on the website: **[https://openclash.app](https://openclash.app)**
 
-## Disclaimer
+## Notes
 
-Independent guide. Not affiliated with the OpenClash project. The package runs as root on your router — download only from the official GitHub releases and check local regulations.
+   .   with the OpenClash project. The package runs as root on your router — download only from the official GitHub releases and check local regulations.
